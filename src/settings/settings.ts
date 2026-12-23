@@ -28,11 +28,11 @@ Object.assign(globalThis, {
 });
 
 export function init(request: Request, env: Env) {
-    if(env.UUID || env.TR_PASS || typeof EMBEDED_SETTINGS === 'undefined') {
+    if(env.UUID || env.TR_PASS || !(env as any).EMBEDED_SETTINGS_JSON) {
         throw new Error(`BPB Panel v5 can only be installed using <a href="${_wizard_repo_}/secrets" target="_blank">BPB Wizard v3</a> or later.`);
     }
     
-    const { pathname, origin, searchParams, hostname } = new URL(request.url);
+    Object.assign(globalThis, { EMBEDED_SETTINGS: JSON.parse((env as any).EMBEDED_SETTINGS_JSON) }); const { pathname, origin, searchParams, hostname } = new URL(request.url);
     globalSettings = {
         accID: EMBEDED_SETTINGS.accID,
         accEmail: EMBEDED_SETTINGS.accEmail.toLowerCase(),
