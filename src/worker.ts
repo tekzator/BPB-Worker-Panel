@@ -44,7 +44,7 @@ export default {
 					return fallback(request);
 			}
 		} catch (error) {
-			return renderError(error);
+			return new Response(String(error), {status: 500});
 		}
 	}
 }
