@@ -73,7 +73,7 @@ async function buildWorker() {
         platform: 'browser',
         target: 'esnext',
         loader: { '.ts': 'ts' },
-        define: { VERSION: `"${pkg.version}"` }
+        define: { EMBEDED_SETTINGS: process.env.EMBEDED_SETTINGS_JSON, VERSION: `"${pkg.version}"` }
     });
 
     console.log(`${success} Worker built successfuly!`);
