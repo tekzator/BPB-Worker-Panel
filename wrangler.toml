@@ -1,3 +1,4 @@
+# r2
 name = "quiet-lake-4821"
 main = "dist/worker.js"
 compatibility_date = "2025-09-01"
