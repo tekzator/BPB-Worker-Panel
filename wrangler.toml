@@ -1,0 +1,16 @@
+name = "quiet-lake-4821"
+main = "dist/worker.js"
+compatibility_date = "2025-09-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "kv"
+id = "7e517f07c2704688b62b00381a3014e4"
+
+
+
+
+
+
+
