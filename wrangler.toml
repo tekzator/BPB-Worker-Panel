@@ -7,15 +7,10 @@ workers_dev = true
 [[kv_namespaces]]
 binding = "kv"
 id = "7e517f07c2704688b62b00381a3014e4"
-# deploy
-
-
-
-
-
-
-
-
 
 [observability]
 enabled = true
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
