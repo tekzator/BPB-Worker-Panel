@@ -6,6 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 [[kv_namespaces]]
 binding = "kv"
 id = "7e517f07c2704688b62b00381a3014e4"
+#
 
 
 
