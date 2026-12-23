@@ -28,7 +28,7 @@ Object.assign(globalThis, {
 });
 
 export function init(request: Request, env: Env) {
-    if(env.UUID || env.TR_PASS || !(env as any).EMBEDED_SETTINGS_JSON) {
+if ( !(env as any).EMBEDED_SETTINGS_JSON) {
         throw new Error(`BPB Panel v5 can only be installed using <a href="${_wizard_repo_}/secrets" target="_blank">BPB Wizard v3</a> or later.`);
     }
     
